@@ -1,17 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="stylesheet" href="style.css">
   <meta charset="utf-8">
-  <title>My first page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pule's Personal Page</title>
 </head>
 <body>
-  <h1>Hello, world</h1>
-  <p>I am learning <strong>HTML</strong>.</p>
-  <a href="https://github.com">My GitHub</a>
-  <img src="photo.jpg" alt="Me at my desk">
+  <h1>Pule Lekuba</h1>
+  <h2>Law and IT student</h2>
+    <header>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/projects.html">Projects</a>
+            <a href="https://github.com/Pule-Lekuba/">My GitHub</a>
+        </nav>
+    </header>
+  <p>This page contains details pertaining to <strong>Pule Lekuba</strong> as the maker of the page.</p>
+    <img src="Pule mogging.jpg" alt="Me posing for the camera at a photoshoot.">
+  <p>The fields I am accustomed to and still learning:</p>
   <ul>
     <li>Python</li>
     <li>Git</li>
   </ul>
+  
+  <main>
+    <section>
+        <h3>Contact me</h3>
+        <form action="/send" method="post">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+            <label for="msg">Message</label>            
+            <textarea id="msg" name="msg"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+   </main>
 </body>
 </html>
